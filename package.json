@@ -18,7 +18,7 @@
         "axios": "^0.22.0",
         "gh-pages": "^3.2.3",
         "next": "^12.0.4",
-        "nodemailer": "^6.7.2",
+        "nodemailer": "^9.0.1",
         "nodemailer-sendgrid-transport": "^0.2.0",
         "react": "^17.0.2",
         "react-accessible-accordion": "^3.3.5",
